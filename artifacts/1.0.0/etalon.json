@@ -1,0 +1,72 @@
+[
+  {
+    "request": {
+      "tenure": 2,
+      "MonthlyCharges": 24.4,
+      "TotalCharges": 36.55,
+      "Contract": "Month-to-month",
+      "InternetService": "DSL",
+      "TechSupport": "No",
+      "PaymentMethod": "Mailed check",
+      "PaperlessBilling": "Yes"
+    },
+    "probability": 0.4607481056974209,
+    "prediction": 0
+  },
+  {
+    "request": {
+      "tenure": 48,
+      "MonthlyCharges": 29.9,
+      "TotalCharges": 1388.75,
+      "Contract": "One year",
+      "InternetService": "DSL",
+      "TechSupport": "No",
+      "PaymentMethod": "Bank transfer (automatic)",
+      "PaperlessBilling": "No"
+    },
+    "probability": 0.0300251189696029,
+    "prediction": 0
+  },
+  {
+    "request": {
+      "tenure": 54,
+      "MonthlyCharges": 99.1,
+      "TotalCharges": 5437.1,
+      "Contract": "One year",
+      "InternetService": "Fiber optic",
+      "TechSupport": "Yes",
+      "PaymentMethod": "Electronic check",
+      "PaperlessBilling": "Yes"
+    },
+    "probability": 0.20114782146317703,
+    "prediction": 0
+  },
+  {
+    "request": {
+      "tenure": 5,
+      "MonthlyCharges": 69.95,
+      "TotalCharges": 330.15,
+      "Contract": "Month-to-month",
+      "InternetService": "Fiber optic",
+      "TechSupport": "No",
+      "PaymentMethod": "Electronic check",
+      "PaperlessBilling": "No"
+    },
+    "probability": 0.6199187224677963,
+    "prediction": 1
+  },
+  {
+    "request": {
+      "tenure": 1,
+      "MonthlyCharges": 95.45,
+      "TotalCharges": 95.45,
+      "Contract": "Month-to-month",
+      "InternetService": "Fiber optic",
+      "TechSupport": "No",
+      "PaymentMethod": "Electronic check",
+      "PaperlessBilling": "Yes"
+    },
+    "probability": 0.7537661763811178,
+    "prediction": 1
+  }
+]

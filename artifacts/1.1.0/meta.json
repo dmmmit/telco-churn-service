@@ -1,0 +1,57 @@
+{
+  "model_version": "1.1.0",
+  "algorithm": "logistic_regression",
+  "threshold": 0.42,
+  "features": [
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "Contract",
+    "InternetService",
+    "TechSupport",
+    "PaymentMethod",
+    "PaperlessBilling"
+  ],
+  "seed": 42,
+  "source": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
+  "data_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "sklearn_version": "1.6.1",
+  "splits": {
+    "train": {
+      "rows": 4225,
+      "positive": 1121
+    },
+    "validation": {
+      "rows": 1409,
+      "positive": 374
+    },
+    "test": {
+      "rows": 1409,
+      "positive": 374
+    }
+  },
+  "validation": {
+    "threshold": 0.42,
+    "precision": 0.6071428571428571,
+    "recall": 0.6818181818181818,
+    "f1": 0.6423173803526449,
+    "average_precision": 0.672087656348648,
+    "flagged_share": 0.298083747338538,
+    "tn": 870,
+    "fp": 165,
+    "fn": 119,
+    "tp": 255
+  },
+  "test": {
+    "threshold": 0.42,
+    "precision": 0.5656324582338902,
+    "recall": 0.6336898395721925,
+    "f1": 0.5977301387137453,
+    "average_precision": 0.6180677721357366,
+    "flagged_share": 0.29737402413058905,
+    "tn": 853,
+    "fp": 182,
+    "fn": 137,
+    "tp": 237
+  }
+}

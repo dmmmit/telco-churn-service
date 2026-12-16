@@ -1,0 +1,118 @@
+{
+  "splits": {
+    "train": {
+      "rows": 4225,
+      "positive": 1121
+    },
+    "validation": {
+      "rows": 1409,
+      "positive": 374
+    },
+    "test": {
+      "rows": 1409,
+      "positive": 374
+    }
+  },
+  "metrics": {
+    "validation": {
+      "majority": {
+        "threshold": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "average_precision": 0.2654364797728886,
+        "flagged_share": 0.0,
+        "tn": 1035,
+        "fp": 0,
+        "fn": 374,
+        "tp": 0
+      },
+      "rule": {
+        "threshold": 0.5,
+        "precision": 0.5112219451371571,
+        "recall": 0.5481283422459893,
+        "f1": 0.5290322580645161,
+        "average_precision": 0.40015845945116413,
+        "flagged_share": 0.28459900638750885,
+        "tn": 839,
+        "fp": 196,
+        "fn": 169,
+        "tp": 205
+      },
+      "default": {
+        "threshold": 0.5,
+        "precision": 0.6644518272425249,
+        "recall": 0.5347593582887701,
+        "f1": 0.5925925925925926,
+        "average_precision": 0.672087656348648,
+        "flagged_share": 0.21362668559261888,
+        "tn": 934,
+        "fp": 101,
+        "fn": 174,
+        "tp": 200
+      },
+      "selected": {
+        "threshold": 0.42,
+        "precision": 0.6071428571428571,
+        "recall": 0.6818181818181818,
+        "f1": 0.6423173803526449,
+        "average_precision": 0.672087656348648,
+        "flagged_share": 0.298083747338538,
+        "tn": 870,
+        "fp": 165,
+        "fn": 119,
+        "tp": 255
+      }
+    },
+    "test": {
+      "majority": {
+        "threshold": 0.5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "average_precision": 0.2654364797728886,
+        "flagged_share": 0.0,
+        "tn": 1035,
+        "fp": 0,
+        "fn": 374,
+        "tp": 0
+      },
+      "rule": {
+        "threshold": 0.5,
+        "precision": 0.5090439276485789,
+        "recall": 0.5267379679144385,
+        "f1": 0.5177398160315374,
+        "average_precision": 0.39375377183575216,
+        "flagged_share": 0.27466288147622425,
+        "tn": 845,
+        "fp": 190,
+        "fn": 177,
+        "tp": 197
+      },
+      "default": {
+        "threshold": 0.5,
+        "precision": 0.6055900621118012,
+        "recall": 0.5213903743315508,
+        "f1": 0.5603448275862069,
+        "average_precision": 0.6180677721357366,
+        "flagged_share": 0.22853087295954577,
+        "tn": 908,
+        "fp": 127,
+        "fn": 179,
+        "tp": 195
+      },
+      "selected": {
+        "threshold": 0.42,
+        "precision": 0.5656324582338902,
+        "recall": 0.6336898395721925,
+        "f1": 0.5977301387137453,
+        "average_precision": 0.6180677721357366,
+        "flagged_share": 0.29737402413058905,
+        "tn": 853,
+        "fp": 182,
+        "fn": 137,
+        "tp": 237
+      }
+    }
+  }
+}
